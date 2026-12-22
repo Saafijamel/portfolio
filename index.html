@@ -98,6 +98,15 @@
           <a class="more" href="#demo-bbt">Voir la démo en images →</a>
         </div>
       </article>
+      <article class="project-card glow reveal">
+        <div class="project-image" data-label="CRM SANTÉ"><img src="images/crm-dashboard.png" alt="Tableau de bord CRM Santé" onerror="this.remove()"></div>
+        <div class="project-info">
+          <h3>CRM Santé</h3>
+          <p>Application web de gestion médicale avec un espace médecin et un espace patient : rendez-vous, ordonnances, factures et paiement en ligne.</p>
+          <span>Python · Django · Stripe</span>
+          <a class="more" href="#demo-crm">Voir la démo en images →</a>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -143,6 +152,22 @@
     <div class="gallery wide">
       <figure class="shot glow reveal" data-src="images/bbt-architecture.png"><div class="frame"><i></i><i></i><i></i><em>Architecture ETL</em></div><div class="pic"><img loading="lazy" src="images/bbt-architecture.png" alt="BBT – Architecture ETL"></div><figcaption><b>Architecture ETL</b><p>Le trajet des données, du fichier brut au tableau de bord : trois zones (Bronze, Silver, Gold) qui stockent, nettoient puis organisent les données en étoile avant Power BI.</p></figcaption></figure>
       <figure class="shot glow reveal" data-src="images/bbt-dashboard.png"><div class="frame"><i></i><i></i><i></i><em>Résultat : tableau de bord BBT</em></div><div class="pic"><img loading="lazy" src="images/bbt-dashboard.png" alt="BBT – Résultat : tableau de bord BBT"></div><figcaption><b>Résultat : tableau de bord BBT</b><p>Le résultat final dans Power BI : ventes totales, nombre de clients et de fournisseurs, produits les plus demandés et ventes par client.</p></figcaption></figure>
+    </div>
+  </section>
+
+  <section id="demo-crm" class="section">
+    <p class="section-label reveal">PROJET CRM SANTÉ – APPLICATION WEB DJANGO</p>
+    <h2 class="reveal">CRM Santé en images</h2>
+    <p class="reveal">Une plateforme qui relie le médecin et son patient : de la recherche d'un docteur jusqu'au paiement de la facture. Clique sur une image pour l'agrandir.</p>
+    <div class="tabs reveal" role="tablist">
+      <button class="tab on" data-f="all">Tout</button><button class="tab" data-f="medecin">Espace médecin</button><button class="tab" data-f="patient">Espace patient</button>
+    </div>
+    <div class="gallery crm">
+      <figure class="shot glow reveal" data-cat="medecin" data-src="images/crm-dashboard.png"><div class="frame"><i></i><i></i><i></i><em>Tableau de bord du médecin</em></div><div class="pic"><img loading="lazy" src="images/crm-dashboard.png" alt="CRM Santé – Tableau de bord du médecin"></div><figcaption><b>Tableau de bord du médecin</b><p>Toute l'activité du cabinet en un coup d'œil : patients, rendez-vous, ordonnances et factures, avec le chiffre d'affaires quotidien et l'évolution des rendez-vous par jour.</p></figcaption></figure>
+      <figure class="shot glow reveal" data-cat="patient" data-src="images/crm-medecins.png"><div class="frame"><i></i><i></i><i></i><em>Trouver un médecin</em></div><div class="pic"><img loading="lazy" src="images/crm-medecins.png" alt="CRM Santé – Recherche d'un médecin"></div><figcaption><b>Trouver un médecin</b><p>Le patient cherche un docteur par nom, adresse ou spécialité. Chaque fiche affiche la spécialité et la ville.</p></figcaption></figure>
+      <figure class="shot glow reveal" data-cat="medecin" data-src="images/crm-ordonnance.png"><div class="frame"><i></i><i></i><i></i><em>Ordonnance numérique</em></div><div class="pic"><img loading="lazy" src="images/crm-ordonnance.png" alt="CRM Santé – Ordonnance numérique"></div><figcaption><b>Ordonnance numérique</b><p>Le médecin rédige une ordonnance claire et datée : patient, prescripteur, médicaments, posologie, durée et remarques.</p></figcaption></figure>
+      <figure class="shot glow reveal" data-cat="medecin" data-src="images/crm-facture.png"><div class="frame"><i></i><i></i><i></i><em>Facturation</em></div><div class="pic"><img loading="lazy" src="images/crm-facture.png" alt="CRM Santé – Facture de consultation"></div><figcaption><b>Facturation</b><p>Une facture détaillée par consultation, avec son statut de règlement, prête à être imprimée ou téléchargée.</p></figcaption></figure>
+      <figure class="shot glow reveal" data-cat="patient" data-src="images/crm-paiement.png"><div class="frame"><i></i><i></i><i></i><em>Paiement en ligne</em></div><div class="pic"><img loading="lazy" src="images/crm-paiement.png" alt="CRM Santé – Paiement en ligne avec Stripe"></div><figcaption><b>Paiement en ligne</b><p>Le patient règle sa facture par carte bancaire, Apple Pay ou Link grâce à l'intégration de Stripe (environnement de test).</p></figcaption></figure>
     </div>
   </section>
 
