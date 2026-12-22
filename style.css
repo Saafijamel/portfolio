@@ -248,3 +248,10 @@ body { background: transparent; }
     white-space: nowrap;
   }
 }
+
+/* ================= CRM SANTÉ ================= */
+.gallery.crm{grid-template-columns:repeat(2,minmax(0,1fr))}
+.crm .shot:first-child{grid-column:1/-1;width:100%;max-width:1000px;margin-inline:auto}
+.crm .pic{aspect-ratio:16/9;background:#f1f5fc}
+.crm .pic img{object-fit:contain;object-position:center}
+@media (max-width:768px){.gallery.crm{grid-template-columns:1fr}}
