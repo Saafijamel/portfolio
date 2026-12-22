@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio de Jamel Saafi, Junior Data Analyst et BI Developer : entrepôts de données, Power BI, SSAS et Machine Learning.">
+<title>Jamel Saafi | Data Analyst & BI Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header id="top">
+  <nav class="navbar">
+    <a href="#home" class="logo">JS<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#home">Accueil</a></li>
+      <li><a href="#about">À propos</a></li>
+      <li><a href="#skills">Compétences</a></li>
+      <li><a href="#projects">Projets</a></li>
+      <li><a href="#journey">Parcours</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <p class="welcome"><i class="dot"></i> Ouvert aux opportunités en Data &amp; BI</p>
+      <h1>Bonjour, je suis <span class="grad">Jamel Saafi</span></h1>
+      <h2>Junior Data Analyst &amp; BI Developer</h2>
+      <p class="typed-line">Je conçois des <b id="typed"></b><i class="caret"></i></p>
+      <p class="hero-description">Diplômé d'un Master professionnel ISIC, mention Très Bien. Je transforme les données brutes en décisions grâce à la Business Intelligence et au Machine Learning.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary">Découvrir mes projets</a>
+        <a href="#contact" class="btn secondary">Me contacter</a>
+        <a href="CV_Jamel_Saafi.pdf" class="btn secondary" download>
+          Télécharger mon CV ↓
+        </a>
+      </div>
+    </div>
+    <div class="photo" id="photo">
+      <img src="images/jamel.jpg" alt="Portrait de Jamel Saafi" width="400" height="400">
+      <span class="badge b1">Master ISIC</span>
+      <span class="badge b2">Data &amp; BI</span>
+    </div>
+  </section>
+
+  <section id="about" class="section reveal">
+    <p class="section-label">DÉCOUVREZ MON PARCOURS</p>
+    <h2>À propos de moi</h2>
+    <p>Je suis diplômé d'un Master professionnel en Ingénierie des Systèmes d'Information et des Connaissances (ISIC) de la FSEGN, avec la mention Très Bien. Je maîtrise la chaîne décisionnelle complète : analyse de données, conception d'entrepôts, développement ETL, cubes OLAP, tableaux de bord interactifs et modèles prédictifs. Mon objectif : contribuer à des projets Data et Business Intelligence à fort impact.</p>
+  </section>
+
+  <section id="skills" class="section">
+    <p class="section-label reveal">MON SAVOIR-FAIRE</p>
+    <h2 class="reveal">Mes compétences</h2>
+    <div class="skills-grid">
+      <div class="skill-card glow reveal"><h3>Business Intelligence</h3><div class="chips"><span>Power BI</span><span>SSAS</span><span>MDX</span><span>SSIS</span><span>Modèle de Kimball</span><span>KPI</span></div></div>
+      <div class="skill-card glow reveal"><h3>Data Engineering</h3><div class="chips"><span>Python</span><span>PySpark</span><span>SQL Server</span><span>ETL</span><span>Data Warehousing</span><span>Parquet</span></div></div>
+      <div class="skill-card glow reveal"><h3>Machine Learning</h3><div class="chips"><span>XGBoost</span><span>Scikit-learn</span><span>SHAP</span><span>Optuna</span><span>Isolation Forest</span><span>LOF</span></div></div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <p class="section-label reveal">MES RÉALISATIONS</p>
+    <h2 class="reveal">Mes projets</h2>
+    <div class="projects-grid">
+      <article class="project-card glow reveal">
+        <div class="project-image" data-label="STEG"><img src="images/interface-app.png" alt="Plateforme décisionnelle STEG" onerror="this.remove()"></div>
+        <div class="project-info">
+          <h3>STEG – Smart BI</h3>
+          <p>Plateforme décisionnelle intelligente pour l'analyse et la prédiction des coupures électriques : entrepôt en constellation, cube SSAS, prévisions XGBoost et détection d'anomalies.</p>
+          <span>Python · PySpark · SQL Server · SSAS · Power BI</span>
+          <a class="more" href="#demo">Voir la démo en images →</a>
+        </div>
+      </article>
+      <article class="project-card glow reveal">
+        <div class="project-image" data-label="DISTRISYS"><img src="images/distrisys-vue.png" alt="Tableau de bord Distrisys" onerror="this.remove()"></div>
+        <div class="project-info">
+          <h3>Distrisys – Business Intelligence</h3>
+          <p>Système décisionnel pour analyser les ventes, la rentabilité, les clients et la logistique, avec suivi du réalisé par rapport au budget.</p>
+          <span>SSIS · SQL Server · SSAS · Power BI</span>
+          <a class="more" href="#demo-distrisys">Voir la démo en images →</a>
+        </div>
+      </article>
+      <article class="project-card glow reveal">
+        <div class="project-image" data-label="BBT"><img src="images/bbt-dashboard.png" alt="Tableau de bord BBT" onerror="this.remove()"></div>
+        <div class="project-info">
+          <h3>BBT – Data Warehouse</h3>
+          <p>Traitement et transformation des données pour construire un système décisionnel complet, de l'ingestion aux tableaux de bord.</p>
+          <span>Python · PySpark · SQL Server · Power BI</span>
+          <a class="more" href="#demo-bbt">Voir la démo en images →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="demo" class="section">
+    <p class="section-label reveal">PROJET STEG – EXPERT BI</p>
+    <h2 class="reveal">STEG Expert BI en images</h2>
+    <p class="reveal">Des captures réelles de mon projet de fin d'études pour la STEG. Clique sur une image pour l'agrandir.</p>
+    <div class="tabs reveal" role="tablist">
+      <button class="tab on" data-f="all">Tout</button><button class="tab" data-f="bi">Tableaux de bord Power BI</button><button class="tab" data-f="ia">Agent IA</button><button class="tab" data-f="xai">IA explicable</button>
+    </div>
+    <div class="gallery">
+      <figure class="shot glow reveal" data-cat="bi" data-src="images/vue-globale.png"><div class="frame"><i></i><i></i><i></i><em>Vue globale du réseau</em></div><div class="pic"><img loading="lazy" src="images/vue-globale.png" alt="Vue globale du réseau"></div><figcaption><b>Vue globale du réseau</b><p>Les indicateurs clés du réseau électrique d'un seul coup d'œil : charge, surcharge, clients affectés. La courbe montre l'évolution de 2018 à 2025, avec un pic de charge en 2022.</p></figcaption></figure>
+      <figure class="shot glow reveal" data-cat="bi" data-src="images/analyse-reseau.png"><div class="frame"><i></i><i></i><i></i><em>Analyse détaillée du réseau</em></div><div class="pic"><img loading="lazy" src="images/analyse-reseau.png" alt="Analyse détaillée du réseau"></div><figcaption><b>Analyse détaillée du réseau</b><p>Quels postes sont les plus chargés ? À quel moment de l'année ? La charge monte en été, et la canicule est le climat où elle est la plus forte (65,57 %).</p></figcaption></figure>
+      <figure class="shot glow reveal" data-cat="bi" data-src="images/transformateurs.png"><div class="frame"><i></i><i></i><i></i><em>Performance des transformateurs</em></div><div class="pic"><img loading="lazy" src="images/transformateurs.png" alt="Performance des transformateurs"></div><figcaption><b>Performance des transformateurs</b><p>Le taux de charge des transformateurs, mois par mois et saison par saison. L'été est la saison la plus chargée (49,12 %).</p></figcaption></figure>
+      <figure class="shot glow reveal" data-cat="bi" data-src="images/interface-app.png"><div class="frame"><i></i><i></i><i></i><em>Plateforme STEG intégrée</em></div><div class="pic"><img loading="lazy" src="images/interface-app.png" alt="Plateforme STEG intégrée"></div><figcaption><b>Plateforme STEG intégrée</b><p>Mon application web qui réunit tout au même endroit : indicateurs en direct (incidents, SAIDI, SAIFI), alerte prévisionnelle, simulateur What-If et tableaux Power BI intégrés.</p></figcaption></figure>
+      <figure class="shot glow reveal" data-cat="ia" data-src="images/agent-accueil.png"><div class="frame"><i></i><i></i><i></i><em>Agent IA conversationnel</em></div><div class="pic"><img loading="lazy" src="images/agent-accueil.png" alt="Agent IA conversationnel"></div><figcaption><b>Agent IA conversationnel</b><p>On pose une question en français, comme à un collègue, et l'agent répond avec les bonnes données. Des exemples et des boutons rapides guident l'utilisateur.</p></figcaption></figure>
+      <figure class="shot glow reveal" data-cat="ia" data-src="images/agent-saison.png"><div class="frame"><i></i><i></i><i></i><em>Question : quelle saison a le plus d'incidents ?</em></div><div class="pic"><img loading="lazy" src="images/agent-saison.png" alt="Question : quelle saison a le plus d'incidents ?"></div><figcaption><b>Question : quelle saison a le plus d'incidents ?</b><p>L'agent trouve la réponse (l'été, 1 410 incidents) et la détaille par cause et par matériel, sans aucune requête technique à écrire.</p></figcaption></figure>
+      <figure class="shot glow reveal" data-cat="ia" data-src="images/agent-expert.png"><div class="frame"><i></i><i></i><i></i><em>Analyse experte et recommandations</em></div><div class="pic"><img loading="lazy" src="images/agent-expert.png" alt="Analyse experte et recommandations"></div><figcaption><b>Analyse experte et recommandations</b><p>L'agent ne donne pas que des chiffres : il explique pourquoi (la canicule) et propose des actions concrètes, comme renforcer la maintenance des isolateurs.</p></figcaption></figure>
+      <figure class="shot glow reveal" data-cat="xai" data-src="images/criticite.png"><div class="frame"><i></i><i></i><i></i><em>Une coupure est-elle critique ?</em></div><div class="pic"><img loading="lazy" src="images/criticite.png" alt="Une coupure est-elle critique ?"></div><figcaption><b>Une coupure est-elle critique ?</b><p>Un modèle XGBoost évalue la gravité d'une coupure avec un score sur 100 (85,6 ici, niveau élevé) et le répartit entre réseau, météo et historique.</p></figcaption></figure>
+      <figure class="shot glow reveal" data-cat="xai" data-src="images/shap.png"><div class="frame"><i></i><i></i><i></i><em>Comprendre la décision du modèle</em></div><div class="pic"><img loading="lazy" src="images/shap.png" alt="Comprendre la décision du modèle"></div><figcaption><b>Comprendre la décision du modèle</b><p>Avec SHAP, on voit quels facteurs ont poussé le score vers le haut ou vers le bas. Le modèle n'est donc plus une boîte noire.</p></figcaption></figure>
+      <figure class="shot glow reveal" data-cat="xai" data-src="images/actions.png"><div class="frame"><i></i><i></i><i></i><em>Cause et actions recommandées</em></div><div class="pic"><img loading="lazy" src="images/actions.png" alt="Cause et actions recommandées"></div><figcaption><b>Cause et actions recommandées</b><p>Le résultat se termine par la cause principale, le mécanisme du risque et des actions à mener, pour que la décision soit immédiate.</p></figcaption></figure>
+    </div>
+  </section>
+
+  <section id="demo-distrisys" class="section">
+    <p class="section-label reveal">PROJET DISTRISYS – BUSINESS INTELLIGENCE</p>
+    <h2 class="reveal">Distrisys en images</h2>
+    <p class="reveal">Un système décisionnel complet pour une société de distribution d'électroménager : 6 tableaux de bord Power BI, de la vue d'ensemble au suivi du budget. Clique sur une image pour l'agrandir.</p>
+    <div class="gallery">
+      <figure class="shot glow reveal" data-src="images/distrisys-vue.png"><div class="frame"><i></i><i></i><i></i><em>Vue générale et pilotage</em></div><div class="pic"><img loading="lazy" src="images/distrisys-vue.png" alt="Distrisys – Vue générale et pilotage"></div><figcaption><b>Vue générale et pilotage</b><p>Le tableau de bord d'accueil : chiffre d'affaires (48,9 M€), profit et coûts d'un coup d'œil, avec l'évolution mois par mois et le CA par pays (la France en tête).</p></figcaption></figure>
+      <figure class="shot glow reveal" data-src="images/distrisys-commercial.png"><div class="frame"><i></i><i></i><i></i><em>Performance commerciale</em></div><div class="pic"><img loading="lazy" src="images/distrisys-commercial.png" alt="Distrisys – Performance commerciale"></div><figcaption><b>Performance commerciale</b><p>Quels produits et quels sites vendent le plus ? Le CA est détaillé par catégorie, par site et par produit, avec les 1 152 commandes et le tableau des ventes et profits.</p></figcaption></figure>
+      <figure class="shot glow reveal" data-src="images/distrisys-rentabilite.png"><div class="frame"><i></i><i></i><i></i><em>Rentabilité</em></div><div class="pic"><img loading="lazy" src="images/distrisys-rentabilite.png" alt="Distrisys – Rentabilité"></div><figcaption><b>Rentabilité</b><p>Où gagne-t-on de l'argent ? Le taux de marge global est de 29,13 %, avec le profit par produit et la comparaison entre gros et petit ménager.</p></figcaption></figure>
+      <figure class="shot glow reveal" data-src="images/distrisys-clients.png"><div class="frame"><i></i><i></i><i></i><em>Analyse des clients</em></div><div class="pic"><img loading="lazy" src="images/distrisys-clients.png" alt="Distrisys – Analyse des clients"></div><figcaption><b>Analyse des clients</b><p>Qui sont les clients ? CA par client et par type, carte géographique et segmentation en bon client, tiède et très bon client.</p></figcaption></figure>
+      <figure class="shot glow reveal" data-src="images/distrisys-stock.png"><div class="frame"><i></i><i></i><i></i><em>Stock et logistique</em></div><div class="pic"><img loading="lazy" src="images/distrisys-stock.png" alt="Distrisys – Stock et logistique"></div><figcaption><b>Stock et logistique</b><p>Le suivi du stock et des livraisons : commandes en retard par ville et par pays, évolution mensuelle du stock et stock réel par produit.</p></figcaption></figure>
+      <figure class="shot glow reveal" data-src="images/distrisys-budget.png"><div class="frame"><i></i><i></i><i></i><em>Budget vs réalisé</em></div><div class="pic"><img loading="lazy" src="images/distrisys-budget.png" alt="Distrisys – Budget vs réalisé"></div><figcaption><b>Budget vs réalisé</b><p>Compare ce qui était prévu avec ce qui a été réalisé, par site, par famille de produits et par pays, pour repérer les écarts.</p></figcaption></figure>
+    </div>
+  </section>
+
+  <section id="demo-bbt" class="section">
+    <p class="section-label reveal">PROJET BBT – DATA WAREHOUSE</p>
+    <h2 class="reveal">BBT en images</h2>
+    <p class="reveal">Un Data Warehouse construit en PySpark et SQL Server pour centraliser, nettoyer et analyser les données d'une entreprise. Clique sur une image pour l'agrandir.</p>
+    <div class="gallery wide">
+      <figure class="shot glow reveal" data-src="images/bbt-architecture.png"><div class="frame"><i></i><i></i><i></i><em>Architecture ETL</em></div><div class="pic"><img loading="lazy" src="images/bbt-architecture.png" alt="BBT – Architecture ETL"></div><figcaption><b>Architecture ETL</b><p>Le trajet des données, du fichier brut au tableau de bord : trois zones (Bronze, Silver, Gold) qui stockent, nettoient puis organisent les données en étoile avant Power BI.</p></figcaption></figure>
+      <figure class="shot glow reveal" data-src="images/bbt-dashboard.png"><div class="frame"><i></i><i></i><i></i><em>Résultat : tableau de bord BBT</em></div><div class="pic"><img loading="lazy" src="images/bbt-dashboard.png" alt="BBT – Résultat : tableau de bord BBT"></div><figcaption><b>Résultat : tableau de bord BBT</b><p>Le résultat final dans Power BI : ventes totales, nombre de clients et de fournisseurs, produits les plus demandés et ventes par client.</p></figcaption></figure>
+    </div>
+  </section>
+
+  <section id="journey" class="section">
+    <p class="section-label reveal">MON CHEMIN</p>
+    <h2 class="reveal">Parcours</h2>
+    <div class="timeline">
+      <div class="t-item reveal"><time>Fév. – Juin 2026</time><h3>PFE – Stagiaire BI &amp; Data Analytics</h3><p>STEG, Tunis. Plateforme décisionnelle intelligente.</p></div>
+      <div class="t-item reveal"><time>2024 – 2026</time><h3>Master ISIC</h3><p>Faculté des Sciences Économiques et de Gestion de Nabeul.</p></div>
+      <div class="t-item reveal"><time>2021 – 2024</time><h3>Licence en Informatique de Gestion</h3><p>Spécialité Business Intelligence, FSEGN.</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact reveal">
+    <p class="section-label">RESTONS EN CONTACT</p>
+    <h2>Contactez-moi</h2>
+    <p>Je suis ouvert aux opportunités professionnelles en Data et BI.</p>
+    <a href="mailto:jamelsaafi224@gmail.com" class="btn primary">Envoyer un email</a>
+    <p class="links">
+      <a href="https://linkedin.com/in/jamel-saafi-82a1312a6" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <i>|</i>
+    </p>
+  </section>
+</main>
+
+<footer><p>© 2026 Jamel Saafi – Portfolio Data &amp; BI</p></footer>
+<div class="lb" id="lb" hidden><button class="lb-x" aria-label="Fermer">×</button><button class="lb-p" aria-label="Précédente">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="lb-n" aria-label="Suivante">›</button></div>
+<script src="script.js"></script>
+</body>
+</html>
