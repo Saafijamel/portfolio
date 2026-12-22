@@ -228,3 +228,23 @@ footer{text-align:center;padding:26px;background:#0a1324;color:#9aabba;border-to
   .contact .btn { width: 100%; max-width: 320px; }
   .contact .links { margin-top: 10px; }
 }
+
+/* ================= PLEIN ÉCRAN SUR TÉLÉPHONE ================= */
+/* Fond sombre sur toute la page et aucun débordement horizontal */
+html { background: var(--bg); overflow-x: hidden; }
+body { background: transparent; }
+
+/* Menu sur une seule ligne, comme sur PC */
+@media (max-width: 768px) {
+  .navbar { padding: 10px 3%; }
+  .nav-links {
+    width: 100%;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .nav-links a {
+    font-size: clamp(10.5px, 3vw, 12.5px);
+    white-space: nowrap;
+  }
+}
