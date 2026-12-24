@@ -4,7 +4,7 @@ const MAIL = "jamelsaafi224@gmail.com";
 // [mots-clés, réponse, poids]
 const KB = [
  ["bonjour salut hello salam bonsoir hi coucou", "👋 Bonjour et bienvenue !\n\nJe peux vous parler de :\n🧠 ses compétences\n🚀 ses projets\n🎓 son parcours\n📩 ses contacts", 1],
- ["qui profil presentation presente parle about jamel toi who", "👨‍💻 Jamel Saafi\n💼 Junior Data Analyst & BI Developer\n🎓 Master professionnel ISIC, mention Très Bien\n📍 Tunis, Tunisie", 1],
+ ["qui profil presentation presente parle about jamel toi who", "👨‍💻 Jamel Saafi\n💼 Junior Data Analyst & BI Developer\n🎓 Master professionnel ISIC, mention Très Bien\n📍 Tunis, Tunisie", 2],
  ["competence competences skill skills technologie technologies outils maitrise sait connait stack", "✨ Compétences de Jamel\n\n📊 BI\nPower BI · SSAS · MDX · SSIS · Kimball\n\n⚙️ Data Engineering\nPython · PySpark · SQL Server · ETL\n\n🤖 Machine Learning\nXGBoost · Scikit-learn · SHAP · Optuna\n\n🧠 IA / LLM\nLlama 3.1 · Prompt engineering · Embeddings", 2],
  ["ia llm llama intelligence artificielle prompt embeddings chatbot nlp generative ai", "🧠 IA / LLM\n\n🦙 Llama 3.1\n✍️ Prompt engineering\n🔎 Embeddings\n💬 NL-to-MDX : une question en langage naturel devient une requête MDX", 4],
  ["machine learning ml xgboost modele prediction shap anomalie", "🤖 Machine Learning\n\n📈 Prévision : XGBoost, Optuna\n🔍 Explicabilité : SHAP\n🚨 Anomalies : Isolation Forest, LOF\n🧰 Outil : Scikit-learn", 4],
@@ -22,6 +22,14 @@ const KB = [
  ["cv resume curriculum telecharger", "📄 Le CV de Jamel\n\n⬇️ Cliquez pour l'ouvrir :\nCV_Jamel_Saafi.pdf", 5],
  ["disponible disponibilite recherche poste emploi job opportunite embauche", "✅ Jamel est ouvert aux opportunités en Data & BI\n\n🤝 Écrivez-lui :\n✉️ " + MAIL, 3],
  ["ou habite ville localisation tunis tunisie location", "📍 Jamel est basé à Tunis, en Tunisie 🇹🇳", 3],
+ ["point points fort forts force forces atout atouts qualite qualites strength strengths", "💪 Points forts de Jamel\n\n🔗 Chaîne décisionnelle complète : ETL, entrepôt, cube, tableaux de bord\n🤖 Machine Learning et IA / LLM appliqués\n💻 Base en développement web\n🏅 Master avec mention Très Bien\n⚡ Projet concret réalisé pour la STEG", 6],
+ ["pourquoi recruter embaucher choisir why hire avantage valeur", "🌟 Pourquoi choisir Jamel ?\n\n📊 Il couvre la donnée de bout en bout\n🧠 Il sait intégrer un LLM dans une application\n⚡ Il a livré un projet complet pour la STEG\n🎓 Mention Très Bien", 6],
+ ["web developpement developpeur angular spring laravel flask java php javascript html css frontend backend", "💻 Développement\n\n🐍 Flask · Django\n🅰️ Angular\n🍃 Spring Boot · Java\n🐘 Laravel · PHP", 3],
+ ["base bases donnees database sqlite mysql", "🗄️ Bases de données\n\n✅ SQL\n✅ SQL Server\n✅ SQLite", 4],
+ ["methode methodes methodologie agile scrum crisp gimsi kimball git ubuntu linux outil", "🧭 Méthodes et outils\n\n🔁 Agile / Scrum\n📐 CRISP-DM · GIMSI · Kimball\n🛠️ Git · Ubuntu · Visual Studio · SSMS", 4],
+ ["role metier cherche vise objectif souhaite ambition avenir", "🎯 Objectif de Jamel\n\nUn premier poste de Data Analyst ou BI Developer, et contribuer à des projets Data à fort impact. 🚀", 4],
+ ["salaire pretention remuneration salary age faible faiblesse defaut hobby loisir permis mariee", "🤝 C'est une question à poser directement à Jamel.\n\n📱 +216 25 947 459\n✉️ " + MAIL, 8],
+ ["aide help quoi question questions peux sais faire menu", "💡 Demandez-moi par exemple :\n\n💪 ses points forts\n🧠 ses compétences\n🚀 ses projets\n💼 son expérience\n🎓 sa formation\n🌍 ses langues\n📩 ses contacts", 2],
  ["merci thanks bye revoir", "😊 Avec plaisir !\n\n📩 Pour aller plus loin : " + MAIL, 1],
 ];
 const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(Boolean);
@@ -36,15 +44,16 @@ function dist(a, b) {
   return d[a.length][b.length];
 }
 const close = (w, k) => w === k ? 1 : (k.length < 4 || w.length < 3) ? 0 : dist(w, k) <= (k.length > 6 ? 2 : 1) ? .8 : 0;
+const STOP = "le la les de des du un une et est son sa ses tes ton ta tu il je quel quels quelle quelles sont pour avec dans the is are your what".split(" ");
 function answer(q) {
-  const words = norm(q);
+  const words = norm(q).filter(w => !STOP.includes(w));
   let best = null, top = 0;
   for (const [keys, text, weight] of KB) {
     const ks = keys.split(" ");
     const score = words.reduce((s, w) => s + Math.max(...ks.map(k => close(w, k))), 0) * weight;
     if (score > top) { top = score; best = text; }
   }
-  return best || "🤔 Je n'ai pas encore cette information.\n\n📩 Contactez Jamel directement :\n" + MAIL;
+  return best || "🤔 Je n'ai pas cette information.\n\n💡 Essayez : points forts, compétences, projets, expérience, formation ou contact.\n\n📩 Ou écrivez à Jamel :\n" + MAIL;
 }
 if (typeof document === "undefined") { module.exports = answer; return; }
 
