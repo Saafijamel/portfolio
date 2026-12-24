@@ -9,6 +9,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<style>
+.skills-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1100px){.skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.skills-grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -61,7 +66,7 @@
     <p class="section-label reveal">MON SAVOIR-FAIRE</p>
     <h2 class="reveal">Mes compétences</h2>
     <div class="skills-grid">
-      <div class="skill-card glow reveal" style="grid-column:1/-1;border-color:var(--a)"><h3>IA / LLM</h3><p style="color:var(--mut);margin-bottom:14px">Un assistant conversationnel basé sur Llama 3.1 qui traduit les questions en langage naturel en requêtes MDX.</p><div class="chips"><span>Llama 3.1</span><span>Prompt engineering</span><span>Embeddings</span><span>NL-to-MDX</span></div></div>
+      <div class="skill-card glow reveal" style="border-color:var(--a)"><h3>IA / LLM</h3><div class="chips"><span>Llama 3.1</span><span>Prompt engineering</span><span>Embeddings</span><span>NL-to-MDX</span></div></div>
       <div class="skill-card glow reveal"><h3>Business Intelligence</h3><div class="chips"><span>Power BI</span><span>SSAS</span><span>MDX</span><span>SSIS</span><span>Modèle de Kimball</span><span>KPI</span></div></div>
       <div class="skill-card glow reveal"><h3>Data Engineering</h3><div class="chips"><span>Python</span><span>PySpark</span><span>SQL Server</span><span>ETL</span><span>Data Warehousing</span><span>Parquet</span></div></div>
       <div class="skill-card glow reveal"><h3>Machine Learning</h3><div class="chips"><span>XGBoost</span><span>Scikit-learn</span><span>SHAP</span><span>Optuna</span><span>Isolation Forest</span><span>LOF</span></div></div>
